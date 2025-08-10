@@ -1,0 +1,352 @@
+/* src/index.css o el archivo CSS principal */
+
+/* Estilos de la página completa */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #5c2c77 0%, #a453b3 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* -------------------------------------------
+ * Estilos para el Login
+ * ------------------------------------------- */
+
+.star-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-image: 
+    radial-gradient(2px 2px at 20% 30%, #fff, rgba(255, 255, 255, 0)),
+    radial-gradient(2px 2px at 75% 85%, #fff, rgba(255, 255, 255, 0)),
+    radial-gradient(1px 1px at 60% 70%, #fff, rgba(255, 255, 255, 0)),
+    radial-gradient(1px 1px at 30% 90%, #fff, rgba(255, 255, 255, 0)),
+    radial-gradient(1px 1px at 80% 20%, #fff, rgba(255, 255, 255, 0));
+  background-size: 200px 200px, 300px 300px, 150px 150px;
+  background-position: 0 0, 100px 100px, 50px 50px;
+  animation: twinkle 1.5s infinite alternate; 
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.3;
+  }
+}
+
+.login-wrapper {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.background-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.dunes-layer-1, .dunes-layer-2, .dunes-layer-3 {
+  position: absolute;
+  width: 150vw;
+  height: 50vh;
+  background-color: #834a9b;
+  border-radius: 50%;
+  bottom: -20vh;
+  left: -25vw;
+}
+
+.dunes-layer-2 {
+  background-color: #7b428d;
+  bottom: -15vh;
+  left: 20vw;
+  transform: rotate(10deg) scale(1.1);
+}
+
+.dunes-layer-3 {
+  background-color: #6a3a7a;
+  bottom: -10vh;
+  left: -10vw;
+  transform: scale(0.9);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  width: 350px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-title {
+  font-size: 2em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.google-login-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px;
+  background-color: #4285f4; 
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.google-login-button:hover {
+  background-color: #357ae8;
+}
+
+/* -------------------------------------------
+ * Estilos para el Dashboard (NUEVOS)
+ * ------------------------------------------- */
+
+.dashboard-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4c1d95, #6b21a8);
+  color: white;
+  padding: 1rem;
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 36rem; /* Tailwind 'max-w-lg' */
+  padding: 2rem;
+  background-color: white;
+  border-radius: 1.5rem; /* Tailwind 'rounded-2xl' */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Tailwind 'shadow-xl' */
+  text-align: center;
+  color: #1f2937; /* Tailwind 'text-gray-800' */
+  position: relative;
+  z-index: 10;
+}
+
+.dashboard-title {
+  font-size: 2.25rem; /* Tailwind 'text-4xl' */
+  font-weight: 700; /* Tailwind 'font-bold' */
+  color: #8b5cf6; /* Tailwind 'text-purple-700' */
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-welcome {
+  font-size: 1.25rem; /* Tailwind 'text-xl' */
+  color: #4b5563; /* Tailwind 'text-gray-600' */
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-info-section {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* Tailwind 'space-y-4' */
+}
+
+.profile-item {
+  background-color: #f3f4f6; /* Tailwind 'bg-gray-100' */
+  padding: 1rem;
+  border-radius: 0.5rem; /* Tailwind 'rounded-lg' */
+}
+
+.profile-label {
+  font-weight: 600; /* Tailwind 'font-semibold' */
+  color: #7c3aed; /* Tailwind 'text-purple-600' */
+}
+
+.profile-value {
+  font-size: 1.125rem; /* Tailwind 'text-lg' */
+}
+
+.logout-button {
+  margin-top: 2rem; /* Tailwind 'mt-8' */
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem; /* Tailwind 'text-lg' */
+  font-weight: 600; /* Tailwind 'font-semibold' */
+  color: white;
+  background-color: #dc2626; /* Tailwind 'bg-red-600' */
+  border-radius: 9999px; /* Tailwind 'rounded-full' */
+  transition-property: background-color;
+  transition-duration: 300ms;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Tailwind 'shadow-lg' */
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #b91c1c; /* Tailwind 'hover:bg-red-700' */
+}
+
+/* -------------------------------------------
+ * Estilos para las pantallas de carga y error
+ * ------------------------------------------- */
+
+.loading-screen, .error-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.loading-screen {
+  background: linear-gradient(135deg, #4c1d95, #6b21a8);
+  color: white;
+}
+
+.loading-spinner {
+  height: 2.5rem;
+  width: 2.5rem;
+  color: white;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.error-screen {
+  background-color: #f9fafb; /* Tailwind 'bg-gray-100' */
+}
+
+.error-card {
+  width: 100%;
+  max-width: 28rem; /* Tailwind 'max-w-md' */
+  padding: 2rem;
+  background-color: white;
+  border-radius: 1rem; /* Tailwind 'rounded-2xl' */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Tailwind 'shadow-xl' */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Tailwind 'space-y-6' */
+}
+
+.error-icon {
+  height: 4rem;
+  width: 4rem;
+  color: #ef4444; /* Tailwind 'text-red-500' */
+  margin: 0 auto;
+}
+
+.error-title {
+  font-size: 1.5rem; /* Tailwind 'text-2xl' */
+  font-weight: 700; /* Tailwind 'font-bold' */
+  color: #1f2937; /* Tailwind 'text-gray-800' */
+}
+
+.error-message {
+  color: #4b5563; /* Tailwind 'text-gray-600' */
+}
+
+.login-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: white;
+  background-color: #2563eb; /* Tailwind 'bg-blue-600' */
+  border-radius: 9999px;
+  transition-property: background-color;
+  transition-duration: 300ms;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.login-link:hover {
+  background-color: #1d4ed8; /* Tailwind 'hover:bg-blue-700' */
+}
+/* Añadir al final de tu archivo CSS */
+
+.dashboard-main-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 90rem; /* Ancho máximo para el dashboard */
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.dashboard-left-panel {
+  width: 100%;
+}
+
+.dashboard-charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  width: 100%;
+}
+
+.chart-card {
+  background-color: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  color: #1f2937;
+  text-align: center;
+}
+
+.chart-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #8b5cf6;
+  margin-bottom: 1rem;
+}
+
+/* Media query para pantallas grandes */
+@media (min-width: 1024px) {
+  .dashboard-main-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .dashboard-left-panel {
+    width: 25%;
+    min-width: 20rem;
+  }
+  .dashboard-charts-container {
+    width: 75%;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
